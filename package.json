@@ -1,0 +1,21 @@
+{
+  "name": "voiceowl-transcription",
+  "version": "1.0.0",
+  "description": "Node.js + TypeScript backend that satisfies and includes the bonus items: dotenv, TypeScript interfaces, simple retry on download, and a Jest test",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhaskar4u/voiceowl-transcription.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bhaskar4u/voiceowl-transcription/issues"
+  },
+  "homepage": "https://github.com/bhaskar4u/voiceowl-transcription#readme"
+}
