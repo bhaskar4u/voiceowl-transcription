@@ -1,21 +1,35 @@
 {
   "name": "voiceowl-transcription",
   "version": "1.0.0",
-  "description": "Node.js + TypeScript backend that satisfies and includes the bonus items: dotenv, TypeScript interfaces, simple retry on download, and a Jest test",
-  "main": "index.js",
+  "main": "dist/server.js",
+  "license": "MIT",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "ts-node -r tsconfig-paths/register src/server.ts",
+    "build": "tsc",
+    "dev": "nodemon --watch src --exec ts-node src/server.ts",
+    "test": "jest --runInBand --detectOpenHandles --forceExit",
+    "lint": "eslint . --ext .ts"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/bhaskar4u/voiceowl-transcription.git"
+  "dependencies": {
+    "axios": "^1.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "mongoose": "^7.0.0"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/bhaskar4u/voiceowl-transcription/issues"
-  },
-  "homepage": "https://github.com/bhaskar4u/voiceowl-transcription#readme"
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.17",
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.4.0",
+    "@types/supertest": "^6.0.3",
+    "jest": "^29.5.0",
+    "mongodb-memory-server": "^8.12.0",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.1",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.5.0"
+  }
 }
